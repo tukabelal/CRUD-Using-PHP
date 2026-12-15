@@ -1,6 +1,6 @@
 
 <?php  
-include_once($_SERVER['DOCUMENT_ROOT'] . '/NTI Internship/Session1/conn.php');
+require_once __DIR__ . '/../conn.php';
 
 $errors = [];
 $name = $address = $age = $gender =  $doc_id= '';
@@ -27,7 +27,7 @@ if (isset($_GET['id'])) {
             $result = $conn->query($sql);
 
             if ($result) {
-                header("Location: /NTI Internship/Session1/students/list.php");
+                header("Location: list.php";
                 exit();
             } else {
                 echo "<div class='alert alert-danger'>Something went wrong: " . $conn->error . "</div>";
@@ -57,7 +57,7 @@ if (isset($_GET['id'])) {
     <title>Update Studetns</title>
 </head>
 <body>
-<?php  include_once($_SERVER['DOCUMENT_ROOT'] . '/NTI Internship/Session1/layout/navbar.php');?>
+<?php  require_once __DIR__ . '/../layout/navbar.php';?>
  <div class="container my-5">
   <div class="p-3 bg-white shadow rounded">
     <h4 class="mb-3"> Update Students</h4>
@@ -125,7 +125,7 @@ if (isset($_GET['id'])) {
 </div>
 </div>
 
-<?php  include_once($_SERVER['DOCUMENT_ROOT'] . '/NTI Internship/Session1/layout/footer.php');?>
+<?php  require_once __DIR__ . '/../layout/footer.php';?>
 
     
 </body>

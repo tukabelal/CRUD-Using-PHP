@@ -1,14 +1,13 @@
 # University CRUD System
 
-A records system for a university, built with PHP, MySQL and Bootstrap. Six areas of the system each have a full set of pages: list, add, edit and delete.
+A PHP and MySQL records system with CRUD pages for six areas: students, doctors, departments, courses, employees, and admins.
 
-## What is in it
+## Features
 
-- Six modules: students, doctors, departments, courses, employees, admins
-- Add, edit, list and delete pages for every module
-- Server side validation on add and edit: required fields, age must be a positive number, a doctor must be selected
-- Shared layout with navbar, header and footer
-- A search page that filters records
+- List, add, edit, and delete pages for each area
+- Server-side validation on add and edit forms
+- Shared header, navigation, and footer
+- Search that routes to the selected records list
 
 ## Built with
 
@@ -17,16 +16,14 @@ A records system for a university, built with PHP, MySQL and Bootstrap. Six area
 - Bootstrap 5
 - HTML and CSS
 
-## Run it locally
+## Run locally
 
-1. Copy the folder into your server root: `htdocs` in XAMPP, `www` in WAMP. Keep the folder name `NTI Internship/Session1`, because the include paths and links point there.
-2. Create a MySQL database with the tables the code expects. The schema export is not in the repo yet.
-3. Set your database name, user and password in `conn.php`.
-4. Open `http://localhost/NTI%20Internship/Session1/index.php`.
+1. Put this folder anywhere under your local web server's document root. The folder name can be different; includes and navigation links are based on the app location.
+2. Copy `config.example.php` to `config.php` and enter your local database connection settings. `config.php` is ignored by Git and should not be committed.
+3. Create the database and tables the pages expect. The database schema is not included in this repository.
+4. Open the app's `index.php` through your local PHP server.
 
-## What I would do next
+## Next steps
 
 - Use prepared statements instead of building queries with string interpolation.
-- Move the database credentials into a config file that is not committed.
-- Replace the hardcoded folder path with a config value, so the project runs from any folder.
-- Add a login screen, so the admin pages are not open to anyone who finds the URL.
+- Add a login screen so the admin pages are not open to anyone who finds the URL.

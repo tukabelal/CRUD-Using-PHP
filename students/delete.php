@@ -1,11 +1,11 @@
 <?php
-include_once($_SERVER['DOCUMENT_ROOT'] . '/NTI Internship/Session1/conn.php');
+require_once __DIR__ . '/../conn.php';
 
 $id = $_GET['id'];
 $sql = "DELETE FROM students WHERE id = $id";
 
 if (mysqli_query($conn, $sql)) {
-    header("Location: /NTI Internship/Session1/students/list.php");
+    header("Location: list.php";
     exit;
 } else {
     echo "Error deleting record: " . mysqli_error($conn);

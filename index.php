@@ -1,9 +1,9 @@
 
 
-<?php include_once "./layout/header.php"?>
+<?php require_once __DIR__ . '/layout/header.php'?>
 
 <section>
-    <?php include_once "./layout/navbar.php"?>
+    <?php require_once __DIR__ . '/layout/navbar.php'?>
 </section>
 <section class="bg-image text-black d-flex flex-column align-items-center" style="
   background-image: url('Out & About_ New Uni.png');
@@ -18,5 +18,5 @@
   <p>Choose What You Need From the Nav Bar.</p>
 </section>
    
-    <?php include_once "./layout/footer.php" ?>
+    <?php require_once __DIR__ . '/layout/footer.php' ?>
 

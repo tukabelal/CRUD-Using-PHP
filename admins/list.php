@@ -11,8 +11,8 @@ $section ='admins';
 
 
 
- include_once($_SERVER['DOCUMENT_ROOT'] . '/NTI Internship/Session1/layout/navbar.php');
- include_once($_SERVER['DOCUMENT_ROOT'] . '/NTI Internship/Session1/conn.php');
+ require_once __DIR__ . '/../layout/navbar.php';
+ require_once __DIR__ . '/../conn.php';
  
 $search = $_GET['search'] ?? '';
 $sql = "SELECT * FROM admins";
@@ -71,7 +71,7 @@ if ($search) {
     </table>
 </div>
 
-<?php include_once($_SERVER['DOCUMENT_ROOT'] . '/NTI Internship/Session1/layout/footer.php');
+<?php require_once __DIR__ . '/../layout/footer.php';
 ?>
 
 </body>

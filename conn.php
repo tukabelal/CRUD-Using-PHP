@@ -1,12 +1,21 @@
-    <?php    const DB_SERVER = 'localhost';
-    const DB_USERNAME = 'root';
-    const DB_PASSWORD = '';
-    const DB_NAME = 'nti';
+<?php
+if (!defined('APP_BASE_URL')) {
+    $documentRoot = realpath($_SERVER['DOCUMENT_ROOT'] ?? '');
+    $applicationRoot = realpath(__DIR__);
+    $documentRoot = $documentRoot === false ? false : str_replace('\\', '/', $documentRoot);
+    $applicationRoot = $applicationRoot === false ? false : str_replace('\\', '/', $applicationRoot);
 
-    $conn = mysqli_connect(DB_SERVER, DB_USERNAME, DB_PASSWORD, DB_NAME) ;
-
-    if ($conn ===  false) {
-    die('ERROR: Could not connect. ' . mysqli_connect_error());
-
+    if ($documentRoot !== false && $applicationRoot !== false &&
+        ($applicationRoot === $documentRoot || strpos($applicationRoot, rtrim($documentRoot, '/') . '/') === 0)) {
+        $relativePath = ltrim(substr($applicationRoot, strlen($documentRoot)), '/');
+        $segments = $relativePath === '' ? [] : explode('/', $relativePath);
+        $segments = array_map('rawurlencode', $segments);
+        $baseUrl = $segments ? '/' . implode('/', $segments) : '';
+    } else {
+        $baseUrl = '';
     }
 
+    define('APP_BASE_URL', $baseUrl);
+}
+
+require_once __DIR__ . '/config.php';

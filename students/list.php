@@ -1,7 +1,7 @@
 <?php
 $section = 'students';
-include_once($_SERVER['DOCUMENT_ROOT'] . '/NTI Internship/Session1/conn.php');
-include_once($_SERVER['DOCUMENT_ROOT'] . '/NTI Internship/Session1/layout/navbar.php');
+require_once __DIR__ . '/../conn.php';
+require_once __DIR__ . '/../layout/navbar.php';
 
 $search = $_GET['search'] ?? '';
 
@@ -76,7 +76,7 @@ $result = $conn->query($sql);
     </div>
   </div>
 
-  <?php include_once($_SERVER['DOCUMENT_ROOT'] . '/NTI Internship/Session1/layout/footer.php'); ?>
+  <?php require_once __DIR__ . '/../layout/footer.php'; ?>
   </div>
 </body>
 </html>

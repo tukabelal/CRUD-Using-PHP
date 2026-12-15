@@ -1,6 +1,6 @@
 
 <?php  
-include_once($_SERVER['DOCUMENT_ROOT'] . '/NTI Internship/Session1/conn.php');
+require_once __DIR__ . '/../conn.php';
 
 if (isset($_POST['btn'])) {
     $name = $_POST['name'];
@@ -54,7 +54,7 @@ if (isset($_POST['btn'])) {
     <title>Add Students</title>
 </head>
 <body>
-<?php  include_once($_SERVER['DOCUMENT_ROOT'] . '/NTI Internship/Session1/layout/navbar.php');?>
+<?php  require_once __DIR__ . '/../layout/navbar.php';?>
  <div class="container my-5">
   <div class="p-3 bg-white shadow rounded">
     <h4 class="mb-3"> Add Students</h4>
@@ -127,7 +127,7 @@ if (isset($_POST['btn'])) {
 </div>
 </div>
 
-<?php  include_once($_SERVER['DOCUMENT_ROOT'] . '/NTI Internship/Session1/layout/footer.php');
+<?php  require_once __DIR__ . '/../layout/footer.php';
 ?>
 
     

@@ -1,11 +1,11 @@
 
 
-<?php include_once($_SERVER['DOCUMENT_ROOT'] . '/NTI Internship/Session1/conn.php');?>
+<?php require_once __DIR__ . '/../conn.php';?>
 
 <body class="bg-secondary">
     <nav class="navbar navbar-expand-lg navbar-light bg-light">
   <div class="container-fluid">
-    <a class="navbar-brand" href="/NTI%20Internship/Session1/index.php">Home</a>
+    <a class="navbar-brand" href="<?= APP_BASE_URL ?>/index.php">Home</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -16,8 +16,8 @@
             Doctors
           </a>
           <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-            <li><a class="dropdown-item" href="/NTI%20Internship/Session1/doctor/list.php">List</a></li>
-            <li><a class="dropdown-item" href="/NTI%20Internship/Session1/doctor/add.php">Add</a></li>
+            <li><a class="dropdown-item" href="<?= APP_BASE_URL ?>/doctor/list.php">List</a></li>
+            <li><a class="dropdown-item" href="<?= APP_BASE_URL ?>/doctor/add.php">Add</a></li>
           </ul>
         </li>
       </ul>
@@ -27,8 +27,8 @@
             Students
           </a>
           <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-            <li><a class="dropdown-item" href="/NTI%20Internship/Session1/students/list.php">List</a></li>
-            <li><a class="dropdown-item" href="/NTI%20Internship/Session1/students/add.php">Add</a></li>
+            <li><a class="dropdown-item" href="<?= APP_BASE_URL ?>/students/list.php">List</a></li>
+            <li><a class="dropdown-item" href="<?= APP_BASE_URL ?>/students/add.php">Add</a></li>
           </ul>
         </li>
       </ul>
@@ -38,8 +38,8 @@
             Courses
           </a>
           <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-            <li><a class="dropdown-item" href="/NTI%20Internship/Session1/courses/list.php">List</a></li>
-            <li><a class="dropdown-item" href="/NTI%20Internship/Session1/courses/add.php">Add</a></li>
+            <li><a class="dropdown-item" href="<?= APP_BASE_URL ?>/courses/list.php">List</a></li>
+            <li><a class="dropdown-item" href="<?= APP_BASE_URL ?>/courses/add.php">Add</a></li>
           </ul>
         </li>
       </ul>
@@ -49,8 +49,8 @@
             Departments
           </a>
           <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-            <li><a class="dropdown-item" href="/NTI%20Internship/Session1/department/list.php">List</a></li>
-            <li><a class="dropdown-item" href="/NTI%20Internship/Session1/department/add.php">Add</a></li>
+            <li><a class="dropdown-item" href="<?= APP_BASE_URL ?>/department/list.php">List</a></li>
+            <li><a class="dropdown-item" href="<?= APP_BASE_URL ?>/department/add.php">Add</a></li>
           </ul>
         </li>
       </ul>
@@ -60,8 +60,8 @@
             Employees
           </a>
           <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-            <li><a class="dropdown-item" href="/NTI%20Internship/Session1/employees/list.php">List</a></li>
-            <li><a class="dropdown-item" href="/NTI%20Internship/Session1/employees/add.php">Add</a></li>
+            <li><a class="dropdown-item" href="<?= APP_BASE_URL ?>/employees/list.php">List</a></li>
+            <li><a class="dropdown-item" href="<?= APP_BASE_URL ?>/employees/add.php">Add</a></li>
           </ul>
         </li>
       </ul>
@@ -71,8 +71,8 @@
             Admins
           </a>
           <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-            <li><a class="dropdown-item" href="/NTI%20Internship/Session1/admins/list.php">List</a></li>
-            <li><a class="dropdown-item" href="/NTI%20Internship/Session1/admins/add.php">Add</a></li>
+            <li><a class="dropdown-item" href="<?= APP_BASE_URL ?>/admins/list.php">List</a></li>
+            <li><a class="dropdown-item" href="<?= APP_BASE_URL ?>/admins/add.php">Add</a></li>
           </ul>
         </li>
       </ul>
